@@ -1,8 +1,12 @@
 ---
-isGuest: true
 firstName: Jared
 lastName: Smith
 fullName: Jared Smith
-sortPriority: 0
+image: /src/assets/people/smith.webp
+position: Associate Pastor
+email: jared.smith@sojourners.church
+isGuest: false
+sortPriority: 1
 ---
 
+Jared is Associate Pastor at Sojourners Church.
